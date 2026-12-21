@@ -1,0 +1,9 @@
+[package]
+name = "slick-install"
+version = "0.1.0"
+edition = "2024"
+description = "Disk installer for SlickOS"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
